@@ -12,6 +12,8 @@ de reglas de negocio y control de acceso mediante roles y permisos.
 - PostgreSQL
 - SQL
 - PL/pgSQL
+- pgAdmin 4
+- Google Looker Studio
 
 ## Funcionalidades
 
@@ -23,6 +25,7 @@ de reglas de negocio y control de acceso mediante roles y permisos.
 - Administración de servicios hoteleros.
 - Consultas y reportes financieros.
 - Control de acceso mediante roles y permisos.
+- Visualización y análisis de datos mediante un dashboard interactivo.
 
 ## Características técnicas
 
@@ -82,6 +85,18 @@ de la información:
 El script incluye la creación de la estructura, inserción de
 datos de ejemplo, consultas, funciones, procedimientos,
 triggers y configuración de permisos.
+
+## Dashboard y visualización de datos
+
+El proyecto incorpora un dashboard desarrollado en Google Looker
+Studio para facilitar el análisis visual de la información del
+sistema hotelero mediante gráficos e indicadores.
+
+Su objetivo es transformar los datos almacenados en información
+visual que facilite el seguimiento de las operaciones y la toma
+de decisiones.
+
+**[Explorar dashboard interactivo](https://datastudio.google.com/reporting/c27512ed-2e32-46cb-ba35-93aa321e6847)**
 
 ## Documentación
 
